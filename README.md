@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ClientFlow API
 
 <p align="center">
@@ -206,3 +207,7 @@ This project is part of my backend development journey, focusing on:
 
 Computer Science & Engineering Student | Backend Development | Software & AI Engineering
 
+=======
+# ClientFlow
+A RESTful Client Management API built with Python and FastAPI, featuring CRUD operations, Pydantic validation, partial updates, and structured error handling.
+>>>>>>> 1c0aa3e899185d3e0ce47bb3d15175f620d1caf4
