@@ -1,0 +1,11 @@
+[project]
+name = "clientflow"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "email-validator>=2.4.0",
+    "fastapi>=0.170.3",
+    "uvicorn[standard]>=0.58.0",
+]
